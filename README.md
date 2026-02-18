@@ -1,1 +1,1 @@
-Local version
+Local version v3.0
